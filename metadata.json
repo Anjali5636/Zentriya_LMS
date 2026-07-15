@@ -1,0 +1,6 @@
+{
+  "name": "Zentriya LMS",
+  "description": "An enterprise-grade Learning Management System for Zentriya IT Solutions, featuring role-based dashboards for Admins, Trainers, and Students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
